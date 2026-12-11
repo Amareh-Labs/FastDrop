@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+desktop/build_tmp/
+desktop/dist_payload/
+desktop/*.spec
+android/.gradle/
+android/local.properties
+android/app/build/
+android/build/
+android/app/*.jks
+android/app/*.keystore
+dist/*.exe
+dist/*.apk
+*.exe
+*.apk
