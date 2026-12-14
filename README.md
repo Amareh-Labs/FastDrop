@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/fastdrop-cover.jpg" alt="FastDrop — Amareh Labs" width="820" />
+</p>
+
 # FastDrop انتقال سریع و بدون دردسر فایل ها
 
 اپلیکیشن انتقال سریع و کاملاً آفلاین فایل بین **اندروید و ویندوز** روی وای‌فای مشترک یا هات‌اسپات — بدون نیاز به اینترنت.
